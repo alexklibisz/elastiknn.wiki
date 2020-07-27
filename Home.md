@@ -7,7 +7,7 @@ You can track specific tickets more precisely in the [General project](https://g
 - [x] Approximate queries using the canonical LSH schemes from [Mining Massive Datasets](http://www.mmds.org/)
 - [x] AWS infrastructure for large-scale benchmarks.
 - [x] Fast* approximate queries.
-- [ ] More advanced approximate algorithms (permutation LSH, multiprobe LSH, cross-polytope LSH, longest common substring LSH)
+- [ ] More advanced approximate algorithms (permutation LSH, multiprobe LSH, cross-polytope LSH, longest common substring LSH, etc.)
 - [ ] Example Python notebook for visual search on the [Amazon reviews](http://jmcauley.ucsd.edu/data/amazon/links.html) dataset.
 - [ ] Example application providing a search interface to the Amazon reviews dataset using word vectors for text search and image vectors for visual search.
 - [ ] Re-run large-scale benchmarks and report results and best model settings.
