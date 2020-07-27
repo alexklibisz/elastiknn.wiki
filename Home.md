@@ -10,7 +10,8 @@ You can track specific tickets more precisely in the [General project](https://g
 - [ ] More advanced approximate algorithms (permutation LSH, multiprobe LSH, cross-polytope LSH, longest common substring LSH)
 - [ ] Example Python notebook for visual search on the [Amazon reviews](http://jmcauley.ucsd.edu/data/amazon/links.html) dataset.
 - [ ] Example application providing a search interface to the Amazon reviews dataset using word vectors for text search and image vectors for visual search.
-- [ ] Re-run large-scale benchmarks and report results.
+- [ ] Re-run large-scale benchmarks and report results and best model settings.
+- [ ] Submit Elastiknn to the ann-benchmarks project using the best model settings.
 
 ```
 * By "fast", I mean, when profiled in VisualVM, it's obvious why a particular section of the code is a bottleneck, and there's no obvious way to reduce the bottleneck.
